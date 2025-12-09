@@ -1,0 +1,8 @@
+# ninja log v6
+26	1417	7688614163090904	CMakeFiles/Programming_2_project.dir/Subject.cpp.obj	d8e339697036d812
+12	1889	7688614162951277	CMakeFiles/Programming_2_project.dir/main.cpp.obj	425d38fc77001713
+1583	2994	7688614178659275	CMakeFiles/Programming_2_project.dir/UndergraduateStudent.cpp.obj	18fb621a8e69084b
+1889	3265	7688614181721078	CMakeFiles/Programming_2_project.dir/GraduatedStudent.cpp.obj	f04339ad66d6b424
+1418	3493	7688614177013677	CMakeFiles/Programming_2_project.dir/Student.cpp.obj	2a0ff41c14ddf458
+20	1583	7688614163031073	CMakeFiles/Programming_2_project.dir/Person.cpp.obj	f4e555974da611ae
+3493	3784	7688614197758174	Programming_2_project.exe	79054ae3457a7eb4
